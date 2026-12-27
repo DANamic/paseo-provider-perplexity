@@ -1,0 +1,8 @@
+{
+  "id": "perplexity-provider",
+  "name": "Perplexity",
+  "description": "Chat with Perplexity Computer as a Paseo agent through the official Perplexity CLI.",
+  "requirements": {
+    "paseo": ">=0.22.4"
+  }
+}
