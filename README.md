@@ -12,6 +12,7 @@ This is an independent, community plugin. It is **not made by, endorsed by, or a
 - `answer_markdown` items become the assistant message (only changed text is re-sent while an answer grows) and `step` items become tool calls with their command and output (that is what `--verbose=2` is for). Unknown events and item kinds are ignored.
 - `turn.failed`, `error`, and the process exit code produce a message with the documented meaning: not signed in, out of credits, CLI update needed, temporarily unavailable, or the session needs an answer on the web (with the link).
 - Stop sends SIGINT to that process, waits for `turn.cancelled`, sends a second SIGINT after a grace period, then force-kills the CLI. If Perplexity never confirms the stop, the turn is shown as failed with a note to check the session, because it may still be running. Closing the agent stops its turn the same way.
+- Your remaining Perplexity credits appear in Paseo's usage panel, read with `perplexity computer usage`, which spends nothing.
 - New chats run on **Perplexity Cloud** (`--device cloud`). "Run on this computer" is a separate, clearly named option that is **off by default**, because it lets the agent use files and tools on the machine that runs Paseo. After a force-kill, a command the agent had started there can keep running.
 
 ## Setup

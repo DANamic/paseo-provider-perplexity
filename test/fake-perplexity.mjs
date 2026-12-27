@@ -55,6 +55,19 @@ if (argv.includes("models")) {
   process.exit(0);
 }
 
+if (argv.includes("--version")) {
+  process.stdout.write("perplexity 0.0.0\n");
+  process.exit(0);
+}
+if (argv.includes("usage")) {
+  if (scenario === "usage-bad") {
+    process.stderr.write("someone@example.com is not signed in\n");
+    process.exit(3);
+  }
+  process.stdout.write('{"balance":{"kind":"credits","credits":1234.5678,"pool_depleted":false}}\n');
+  process.exit(0);
+}
+
 let stdin = "";
 process.stdin.setEncoding("utf8");
 for await (const chunk of process.stdin) stdin += chunk;

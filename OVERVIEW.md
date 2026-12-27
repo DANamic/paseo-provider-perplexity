@@ -4,6 +4,8 @@ Each message starts one headless `perplexity computer exec` run. The plugin stre
 
 New chats run on Perplexity Cloud. The "Run on this computer" option runs them on the machine that runs Paseo instead, where the agent can read and change that machine's files and use its tools; it is off by default for exactly that reason.
 
+Your remaining Perplexity credits appear in Paseo's usage panel. The plugin reads them with `perplexity computer usage`, which spends nothing.
+
 Setup: the Perplexity CLI must be installed and signed in on the machine that runs the Paseo daemon. Sign in there with `perplexity login` (or `perplexity login --device-auth` over SSH). If the CLI is not on the PATH, point Paseo at it with `agents.providers.perplexity.command` in the daemon config; set `PPLX_HOME` through `agents.providers.perplexity.env` to use a separate CLI state folder. Requires Paseo 0.22.4 or later.
 
 Settings and behavior:
